@@ -1,0 +1,2 @@
+# FrameStudio-corrigido-
+aura
